@@ -30,7 +30,7 @@ Liên kết hay
 * Weebly	https://goo.gl/jbmSmL
 * Google+ Page	https://goo.gl/uMQCWz
 * Instapaper	https://goo.gl/NKCB8q
-* Quora	https://goo.gl/wisyT5
+* Quora	https://goo.gl/Dxrc3N
 * Diigo	https://goo.gl/49WNdM
 * Github	https://goo.gl/nJcBB6
 * Issuu	https://goo.gl/UeLn9U
