@@ -32,6 +32,6 @@ Liên kết hay
 * Instapaper	https://goo.gl/NKCB8q
 * Quora	https://goo.gl/wisyT5
 * Diigo	https://goo.gl/49WNdM
-* Github	https://goo.gl/d7sAet
+* Github	https://goo.gl/nJcBB6
 * Issuu	https://goo.gl/UeLn9U
 * Twitter	https://goo.gl/mjENnH
