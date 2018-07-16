@@ -1,0 +1,1 @@
+Hà Nội và TP HCM hai thành phố lớn và phát triển hàng đầu tại Việt Nam. Là nơi tập trung dân cư rất đông đúc, các bạn học sinh, sinh viên, các gia đình trẻ chưa có đủ tài chính để mua nhà riêng do đó nhu cầu thuê nhà liền kề là giải pháp hoàn hảo nhất.
