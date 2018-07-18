@@ -1,0 +1,1 @@
+Nhu cầu mua bán nhà liền kề tại các thành phố lớn đang ngày một tăng lên, khi mà lượng người tập chung về các thành phố lớn ngày một tăng chóng mặt. Loại hình căn hộ này phù hợp với tầng lớp người có mức thu nhập khá.
