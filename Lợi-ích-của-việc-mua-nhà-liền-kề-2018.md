@@ -1,5 +1,6 @@
 Nhu cầu [tìm mua nhà liền kề](https://goo.gl/gugW3G) tỉnh thành to đang ngày càng tăng lên, trong khi lượng người tập chung về những tỉnh thành lớn càng ngày càng nâng cao chóng mặt. Mẫu hình căn hộ này phù hợp sở hữu tầng lớp người với mức thu nhập khá.
 ![](http://sv1.upsieutoc.com/2018/07/17/cho-thue-nha-lien-ke.jpg)
+
 [Homedy.com](Homedy.com) thành lập mang mục đích kết nối người mang nhu cầu mua nhà liền kề với người dùng một cách thức mau chóng và chính xác.
 Menu:
 * Google Drive Folders	https://goo.gl/U9ud5w
@@ -10,6 +11,7 @@ Menu:
 * Google Sites	https://goo.gl/fE5LnT
 * Google Sheets	https://goo.gl/ccPFjo
 * Google Form	https://goo.gl/S47d7v
+
 Mỗi ngày Homedy đã khắc phục nhu cầu về đầu tư căn hộ liền kề cho hàng trăm người, mà ko lo âu về việc bị lường đảo hoặc thông báo ko chính xác.
 
 **lợi ích của Homedy.com trong việc mua đất liền kề**
@@ -20,6 +22,7 @@ Mỗi ngày Homedy đã khắc phục nhu cầu về đầu tư căn hộ liền
 * Tiết kiệm thời kì tối đa
 * Giúp các bạn mua được nhà chỉ trong 24h
 * tránh những giá bán phát sinh
+
 Liên kết hay
 
 * Blogspot
