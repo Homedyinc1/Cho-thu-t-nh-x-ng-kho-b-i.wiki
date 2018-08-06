@@ -42,7 +42,7 @@ lúc dùng dịch vụ của Homedy các các bạn sẽ được tương trợ 
 
 * hạn chế những mức giá phát sinh
 
-* Liên kết hay:
+ Liên kết hay:
 
 * blogspot
 * https://goo.gl/3ZiqCT
