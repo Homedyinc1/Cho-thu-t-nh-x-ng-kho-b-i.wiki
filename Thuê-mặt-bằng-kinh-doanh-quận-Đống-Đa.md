@@ -1,8 +1,8 @@
-Website đăng tin mua bán nhà đất, bất động sản - Homedy.com
-Address: 203 Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
-Phone: 093.268.2687
-Email: Contact@homedy.com
-Link: https://homedy.com/cho-thue-cua-hang-mat-bang-ban-le-quan-dong-da-ha-noi
+* Website đăng tin mua bán nhà đất, bất động sản - Homedy.com
+* Address: 203 Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
+* Phone: 093.268.2687
+* Email: Contact@homedy.com
+* Link: https://homedy.com/cho-thue-cua-hang-mat-bang-ban-le-quan-dong-da-ha-noi
 
 Nhu cầu thuê cửa hàng, mặt bằng kinh doanh tại Q. Đống Đa
 hiện giờ nhu cầu kiếm tìm [thuê mặt bằng kinh doanh Quận Đống Đa](https://goo.gl/XspZVW) các thị thành to là rất cao. Phổ thông người thậm chí bỏ phổ biến thời gian và tiền nong nhưng cũng vẫn chẳng thể mua được địa chỉ bằng lòng.
