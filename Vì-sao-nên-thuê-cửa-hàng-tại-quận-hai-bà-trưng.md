@@ -1,12 +1,12 @@
-Website đăng tin mua bán nhà đất, bất động sản - Homedy.com
-Address
-203 Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
-Phone
-093.268.2687
-Email
-Contact@homedy.com
-Link
-https://homedy.com/cho-thue-cua-hang-mat-bang-ban-le-quan-hai-ba-trung-ha-noi
+* Website đăng tin mua bán nhà đất, bất động sản - Homedy.com
+* Address
+* 203 Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
+* Phone
+* 093.268.2687
+* Email
+* Contact@homedy.com
+* Link
+* https://homedy.com/cho-thue-cua-hang-mat-bang-ban-le-quan-hai-ba-trung-ha-noi
 ## Nhu cầu thuê cửa hàng, mặt bằng kinh doanh tại quận Hai Bà Trưng
 
 Hà Nội thủ đô tài chính, kinh tế lớn của cả nước với dân số đông nên hiện nay có ngày càng nhiều những nhu cầu về tìm kiếm [cho thuê cửa hàng kinh doanh giá rẻ quận hai bà trưng](https://goo.gl/2K15me) hợp lý. Nhưng quả thật để có thể tìm được một địa chỉ mà mình ưng ý trong vô số nhưng thông tin hay quảng cáo trên mạng thì đây không phải là chuyện dễ dàng.
