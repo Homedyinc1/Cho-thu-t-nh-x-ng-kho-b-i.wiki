@@ -12,14 +12,14 @@ Nhưng lúc truy cập tại Homedy bạn mang thể mau chóng sắm được l
 
 Menu:
 
-Google Drive Folders	https://goo.gl/HjcVBj
-Google Docs	https://goo.gl/ByurmA
-Google My Maps	https://goo.gl/S77vHV
-Google Drawing	https://goo.gl/LXZaW9
-Google Presentation	https://goo.gl/wCc3c1
-Google Sites	https://goo.gl/93KiEM
-Google Sheets	https://goo.gl/KaHXfv
-Google Form	https://goo.gl/fXbGTf
+* Google Drive Folders	https://goo.gl/HjcVBj
+* Google Docs	https://goo.gl/ByurmA
+* Google My Maps	https://goo.gl/S77vHV
+* Google Drawing	https://goo.gl/LXZaW9
+* Google Presentation	https://goo.gl/wCc3c1
+* Google Sites	https://goo.gl/93KiEM
+* Google Sheets	https://goo.gl/KaHXfv
+* Google Form	https://goo.gl/fXbGTf
 
 Homedy địa chỉ cho các quý khách tìm kiếm bất động sản
 
